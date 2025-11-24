@@ -1,0 +1,176 @@
+/* ==== BANNER HERO ==== */
+.banner-blackfriday {
+  width: 100%;
+  max-width: 500px; /* Puedes ajustarlo */
+  margin: 40px auto 40px auto;
+  display: block;
+  animation: fadeIn 1.2s ease forwards;
+}
+
+.banner-blackfriday img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease;
+}
+
+/* ==== HOVER ANIMADO ==== */
+.banner-blackfriday:hover img {
+  transform: scale(1.03);
+}
+
+/* Fade-in suave */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* ===== GENERAL ===== */
+.catalogo {
+  width: 90%;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* GRID PRINCIPAL */
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 25px;
+}
+
+/* TARJETA */
+.item {
+  background: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+  position: relative;
+  cursor: pointer;
+}
+
+.item:hover {
+  transform: translateY(-5px);
+}
+
+.item img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* BADGE DESCUENTO */
+.tag-desc {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #ff8fab;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* TEXTOS */
+.categoria {
+  margin-top: 10px;
+  font-size: 11px;
+  color: #999;
+  letter-spacing: 0.5px;
+}
+
+.titulo {
+  font-size: 14px;
+  margin: 6px 0;
+  color: #2e2e2e;
+}
+
+.precio-original {
+  font-size: 12px;
+  text-decoration: line-through;
+  color: #b4b4b4;
+}
+
+.precio {
+  font-size: 15px;
+  font-weight: bold;
+  color: #e63956;
+}
+
+/* =======================
+       RESPONSIVE
+========================== */
+
+/* Pantallas muy pequeñas (celulares) */
+@media (max-width: 480px) {
+  .grid-productos {
+    grid-template-columns: 1fr;
+  }
+
+  .titulo {
+    font-size: 13px;
+  }
+
+  .precio {
+    font-size: 14px;
+  }
+
+  .tag-desc {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+}
+
+/* Celulares grandes */
+@media (max-width: 768px) {
+  .grid-productos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .grid-productos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* PC mediana */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .grid-productos {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* PC grande */
+@media (min-width: 1441px) {
+  .grid-productos {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+  .banner-blackfriday {
+    max-width: 100%;
+    margin-bottom: 25px;
+  }
+
+  .banner-blackfriday img {
+    border-radius: 8px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .banner-blackfriday {
+    max-width: 95%;
+  }
+}

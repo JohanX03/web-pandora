@@ -1,0 +1,331 @@
+.cartp_imagenes_arriba {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0;
+    padding: 10px 30px;
+    background: #fff;
+}
+
+.cartp_img_izquierda,
+.cartp_img_derecha {
+    max-height: 50px;
+    object-fit: contain;
+    margin-right: 60px;
+}
+
+/* BARRA ROSA ESTILO PANDORA */
+.cartp_barra_envio {
+    background-color: #e35b8f;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+/* ----------------- FORMULARIO ----------------- */
+.registrooos-container {
+    max-width: 500px;
+    margin: 40px auto;
+    background: linear-gradient(to bottom, #f9c5d1, #f3d6e0);
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    font-family: 'Arial', sans-serif;
+}
+
+.registrooos-container h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #000;
+}
+
+/* Mensajes */
+.registrooos-container p {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.registrooos-container label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #000;
+}
+
+/* Inputs */
+.registrooos-container input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.registrooos-container input:focus {
+    border-color: #d6007f;
+    box-shadow: 0 0 5px rgba(214, 0, 127, 0.5);
+    outline: none;
+}
+
+/* Botón */
+.btn-registrooos {
+    width: 100%;
+    padding: 12px;
+    background-color: #000;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-registrooos:hover {
+    background-color: #333;
+    transform: scale(1.02);
+}
+
+/* ----------------- RESPONSIVE ----------------- */
+@media (max-width: 768px) {
+    .registrooos-container {
+        margin: 30px 15px;
+        padding: 25px;
+    }
+
+    .cartp_imagenes_arriba {
+        padding: 10px 15px;
+    }
+
+    .cartp_barra_envio {
+        font-size: 16px;
+        padding: 12px 0;
+    }
+
+    .registrooos-container h2 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .registrooos-container {
+        padding: 20px 15px;
+    }
+
+    .registrooos-container h2 {
+        font-size: 22px;
+    }
+
+    .cartp_img_izquierda,
+    .cartp_img_derecha {
+        max-height: 40px;
+    }
+
+    .cartp_barra_envio {
+        font-size: 14px;
+        padding: 10px 0;
+    }
+}   
+
+@media (max-width: 1024px) {
+    .cartp_imagenes_arriba {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 10px 20px;
+        margin-bottom: -20px; /* imágenes un poco sobre la franja */
+    }
+
+    .cartp_img_izquierda,
+    .cartp_img_derecha {
+        max-height: 45px;
+        margin-right: 40px;
+    }
+
+    .cartp_barra_envio {
+        font-size: 17px;
+        padding: 35px 0 18px 0;
+    }
+
+    .registrooos-container {
+        margin: 30px 20px;
+        padding: 25px 20px;
+    }
+
+    .registrooos-container h2 {
+        font-size: 26px;
+    }
+}
+
+
+
+
+
+
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* ----------------- BANNER SUPERIOR ----------------- */
+.cartp_imagenes_arriba {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end; /* imágenes “caen” sobre la franja rosa */
+    margin-bottom: -25px;
+    padding: 10px 30px;
+    background: #fff;
+    position: relative;
+    z-index: 2;
+}
+
+.cartp_img_izquierda,
+.cartp_img_derecha {
+    max-height: 50px;
+    object-fit: contain;
+    margin-right: 60px;
+}
+
+/* ----------------- FRANJA ROSA ----------------- */
+.cartp_barra_envio {
+    background-color: #e35b8f;
+    color: white;
+    text-align: center;
+    padding: 50px 0 20px 0; /* más espacio arriba para las imágenes */
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+}
+
+/* ----------------- FORMULARIO / CUADRO ROSA ----------------- */
+.registrooos-container {
+    max-width: 500px;
+    margin: 40px auto;
+    background: linear-gradient(to bottom, #f9c5d1, #f3d6e0);
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+.registrooos-container input,
+.registrooos-container textarea {
+    width: 100%;
+    box-sizing: border-box; /* hace que el padding y borde no sobresalgan */
+}
+
+/* Encabezado */
+.registrooos-container h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #000;
+}
+
+/* Mensajes */
+.registrooos-container p {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Labels e Inputs */
+.registrooos-container label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #000;
+}
+
+.registrooos-container input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.registrooos-container input:focus {
+    border-color: #d6007f;
+    box-shadow: 0 0 5px rgba(214, 0, 127, 0.5);
+    outline: none;
+}
+
+/* Botón */
+.btn-registrooos {
+    width: 100%;
+    padding: 12px;
+    background-color: #e6007e;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-registrooos:hover {
+    background-color: #bf0068;
+    transform: scale(1.02);
+}
+
+/* ----------------- RESPONSIVE COMPLETO ----------------- */
+
+.registrooos-container input,
+.registrooos-container textarea {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Que el contenedor nunca exceda el ancho de la pantalla */
+.registrooos-container {
+    max-width: 95%;
+    box-sizing: border-box;
+}
+
+/* Que las imágenes del banner se ajusten */
+.cartp_imagenes_arriba img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Ajuste general de body para móviles */
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* Opcional: asegurar que el formulario se centre siempre */
+.registrooos-container {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
+
+
+@media (max-width:768px) {
+    .cartp_imagenes_arriba {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}

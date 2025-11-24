@@ -1,0 +1,801 @@
+/* ------------------------- */
+/* ESTILOS GENERALES */
+/* ------------------------- */
+
+
+.body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #ffffff;
+}
+
+/* ------------------------- */
+/* ENCABEZADO */
+/* ------------------------- */
+
+.header-ayuda {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  font-size: 22px;
+}
+
+.ticket-btn {
+  background-color: #f3b3c8;
+  padding: 10px 18px;
+  border-radius: 6px;
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  border: 1px solid #b9748b;
+}
+
+/* ------------------------- */
+/* BANNER */
+/* ------------------------- */
+
+.banner-ayuda {
+  background-color: #f8c4d1;
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 50px;
+  align-items: center;
+}
+
+.banner-ayuda h2 {
+  font-size: 70px;
+  font-weight: 900;
+  margin: 0;
+  line-height: 1;
+}
+
+.banner-icon {
+  width: 250px;
+  height: 250px;
+  background-image: url('../img/icono-pandora.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* ------------------------- */
+/* BUSCADOR */
+/* ------------------------- */
+
+.buscador {
+  text-align: center;
+  padding: 35px 0;
+}
+
+.buscador h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.campo-busqueda input {
+  width: 55%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 40px 80px;
+}
+
+.card {
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: 0.2s;
+}
+
+.card:hover {
+  border-color: #d48aa4;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card h4 {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.card p {
+  font-size: 14px;
+  color: #444;
+  margin: 10px 0 15px;
+}
+
+.card a {
+  color: #d16d8a;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* ICONOS SIMPLIFICADOS */
+.icon {
+  width: 45px;
+  height: 45px;
+  margin: 0 auto 10px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+/* ----- ESTILOS GENERALES ----- */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #ffffff;
+  color: #222;
+}
+
+.container {
+  display: flex;
+  padding: 40px;
+  gap: 60px;
+}
+
+/* ----- MENU LATERAL ----- */
+.sidebar {
+  width: 250px;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  margin-bottom: 18px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #000;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #cc2a86;
+  /* rosa pandora */
+}
+
+/* ----- CONTENIDO ----- */
+.content {
+  width: 70%;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.content ul {
+  margin-top: 10px;
+  margin-bottom: 25px;
+}
+
+.email {
+  color: #d92387;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.email:hover {
+  text-decoration: underline;
+}
+
+/* SUBTÍTULOS */
+h3 {
+  margin-top: 35px;
+  font-size: 20px;
+}
+
+/*???????????????????????????????????????????*/
+/* ------------------------- */
+/* ESTILOS GENERALES */
+/* ------------------------- */
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #333;
+}
+
+/* Layout principal: sidebar + contenido */
+.layout {
+  display: flex;
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px;
+  gap: 40px;
+}
+
+/* ------------------------- */
+/* SIDEBAR */
+/* ------------------------- */
+
+.sidebar {
+  width: 250px;
+  border-right: 1px solid #e4e4e4;
+  padding-right: 20px;
+}
+
+.sidebar h3 {
+  font-size: 17px;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 12px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #444;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  color: #d6008f;
+}
+
+.sidebar a.active {
+  font-weight: bold;
+  color: #d6008f;
+}
+
+/* ------------------------- */
+/* CONTENIDO PRINCIPAL */
+/* ------------------------- */
+
+.contenido {
+  flex: 1;
+  padding-right: 20px;
+}
+
+.contenido h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.contenido h2 {
+  font-size: 22px;
+  margin-top: 30px;
+  color: #000;
+}
+
+.contenido h3 {
+  font-size: 18px;
+  margin-top: 25px;
+  color: #000;
+}
+
+.contenido p {
+  line-height: 1.7;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+/* ------------------------- */
+/* LISTAS */
+/* ------------------------- */
+
+.lista {
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+
+.lista li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+/* ------------------------- */
+/* TABLAS */
+/* ------------------------- */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0 40px 0;
+  font-size: 15px;
+}
+
+table th {
+  background: #f6f6f6;
+  padding: 12px;
+  border: 1px solid #ddd;
+  font-weight: bold;
+}
+
+table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+/* ------------------------- */
+/* BLOQUE PARA IMÁGENES */
+/* ------------------------- */
+
+.bloque-imagen {
+  width: 100%;
+  margin: 30px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.placeholder {
+  width: 80%;
+  height: 220px;
+  background: #f7c6e4;
+  border: 2px dashed #d6008f;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #d6008f;
+  font-weight: bold;
+}
+
+/* ------------------------- */
+/* RESPONSIVE */
+/* ------------------------- */
+
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #e4e4e4;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+  }
+}
+
+/*??????????????????????????????????????????????????????????????????????????????*/
+
+/* ======== BANNER PRINCIPAL ======== */
+.banner-tallas {
+  width: 100%;
+  height: 360px;
+  background-image: url("../imagenes/banner.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.banner-texto {
+  max-width: 900px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.banner-texto h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.banner-texto p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* ======== LAYOUT PRINCIPAL ======== */
+.seccion-tallas {
+  display: flex;
+  gap: 40px;
+  padding: 60px 8%;
+  box-sizing: border-box;
+}
+
+/* ======== COLUMNA IZQUIERDA ======== */
+.columna-izq {
+  flex: 1;
+  max-width: 30%;
+}
+
+.columna-izq h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.columna-izq p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* ======== COLUMNA DERECHA ======== */
+.columna-der {
+  flex: 2;
+}
+
+/* ======== MENÚ SUPERIOR (CATEGORÍAS) ======== */
+.menu-tallas ul {
+  display: flex;
+  justify-content: center;
+  /* CENTRADO EXACTAMENTE COMO PANDORA */
+  gap: 35px;
+  padding: 0;
+  margin: 0 0 35px 0;
+  list-style: none;
+}
+
+.menu-tallas a {
+  text-decoration: none;
+  font-size: 18px;
+  color: #555;
+  font-weight: 500;
+}
+
+.menu-tallas a:hover,
+.menu-tallas .active {
+  border-bottom: 2px solid #000;
+  color: #000;
+  padding-bottom: 5px;
+}
+
+/* ======== CONTENIDO PRINCIPAL ======== */
+.contenido h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.contenido p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.lista {
+  margin-bottom: 20px;
+}
+
+.lista li {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+/* ======== IMÁGENES ======== */
+.bloque-imagen {
+  width: 100%;
+  text-align: center;
+  margin: 25px 0;
+}
+
+.bloque-imagen img {
+  max-width: 420px;
+  width: 100%;
+}
+
+/* ======== TABLAS ======== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0 40px 0;
+}
+
+table th,
+table td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  font-size: 16px;
+  text-align: center;
+}
+
+table th {
+  background: #f0f0f0;
+  font-weight: bold;
+}
+
+
+/*???????????????????????????????????????????????*/
+
+:root {
+  --bg: #f8f8f8;
+  --accent: #111;
+  --muted: #6b6b6b;
+  --card: #ffffff;
+}
+
+* {
+  box-sizing: border-box
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--accent);
+  margin: 0
+}
+
+.page {
+  display: flex;
+  min-height: 100vh;
+  padding: 32px;
+  justify-content: flex-start;
+}
+
+.sidebar {
+  width: 280px;
+  padding-right: 24px
+}
+
+.brand {
+  font-size: 20px;
+  margin-bottom: 18px
+}
+
+.menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0
+}
+
+.menu li {
+  padding: 10px 0;
+  color: var(--muted)
+}
+
+.menu li.active {
+  font-weight: 700;
+  color: var(--accent)
+}
+
+.screenshot {
+  margin-top: 20px;
+  font-size: 12px;
+  color: var(--muted)
+}
+
+.screenshot img {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #e6e6e6
+}
+
+.content {
+  flex: 1
+}
+
+.card {
+  background: #fff;
+  padding: 28px;
+  border-radius: 6px;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.04);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card h2 {
+  margin-top: 0;
+  border-bottom: 3px solid #111;
+  padding-bottom: 8px;
+  font-size: 18px
+}
+
+.card p {
+  line-height: 1.6;
+  color: #333;
+  text-align: left;
+}
+
+.card ul {
+  margin-left: 18px
+}
+
+.card ul li {
+  margin: 8px 0;
+  text-align: left;
+}
+
+.card .steps {
+  background: #fafafa;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #f0f0f0
+}
+
+@media(max-width:900px) {
+  .page {
+    flex-direction: column;
+    padding: 16px
+  }
+
+  .sidebar {
+    width: 100%;
+    margin-bottom: 16px;
+    padding-right: 0
+  }
+}
+
+
+/*¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿*/
+
+.garantia-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 10px 20px;
+  color: #000;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.garantia-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #000;
+  margin-bottom: 30px;
+}
+
+h3 {
+  font-size: 20px;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+p {
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+ul {
+  margin-left: 25px;
+  margin-bottom: 25px;
+}
+
+li {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+a {
+  color: #d9296f;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/*??????????????????????????¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+}
+
+.page {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  padding: 30px 20px;
+  border-right: 1px solid #eee;
+}
+
+.sidebar .brand {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.menu ul {
+  list-style: none;
+}
+
+.menu li {
+  padding: 10px 0;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.menu li.active {
+  font-weight: bold;
+  color: #000;
+}
+
+.content {
+  flex: 1;
+  padding: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
+.card h2 {
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.card h4 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.card ul {
+  margin: 10px 0 20px 20px;
+  line-height: 1.6;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 900px) {
+  .page {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #eee;
+  }
+
+  .content {
+    padding: 20px;
+  }
+}
